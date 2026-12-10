@@ -1,0 +1,9 @@
+{
+  "appId": "com.meridianspot.terminal",
+  "appName": "Meridian Spot",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

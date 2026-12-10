@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Meridian Spot</string>
+    <string name="title_activity_main">Meridian Spot</string>
+    <string name="package_name">com.meridianspot.terminal</string>
+    <string name="custom_url_scheme">com.meridianspot.terminal</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Spot",
+  "description": "Autonomous AI spot crypto trading terminal with real-time high-volume market analysis, chart intelligence, and strict no-loss risk management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
